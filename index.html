@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü - Berat Barış Baykan</title>
+  <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
+</head>
+<body>
+  <header class="sayfa-ust">
+    <div class="ust-ic">
+      <div>
+        <h1>BMH231 Kavram Sözlüğü</h1>
+        <p class="aciklama">Web Programlama dersi kavramlarını haftalara göre süzebileceğin ve arayabileceğin etkileşimli sözlük.</p>
+        <p class="hazirlayan">Hazırlayan: Berat Barış Baykan (16008124026)</p>
+      </div>
+      <button type="button" id="tema-dugmesi" class="ek-dugme">Koyu Tema</button>
+    </div>
+  </header>
+
+  <nav class="arac-cubugu" aria-label="Arama ve hafta filtreleri">
+    <div class="arama-alani">
+      <label for="arama-kutusu">Kavram Ara:</label>
+      <input type="search" id="arama-kutusu" placeholder="Terim veya tanım yazın...">
+    </div>
+
+    <div class="hafta-dugmeleri" role="group" aria-label="Hafta süzgeci">
+      <button type="button" class="hafta-dugme secili" data-hafta="tumu">Tümü</button>
+      <button type="button" class="hafta-dugme" data-hafta="3">Hafta 3</button>
+      <button type="button" class="hafta-dugme" data-hafta="4">Hafta 4</button>
+      <button type="button" class="hafta-dugme" data-hafta="5">Hafta 5</button>
+      <button type="button" class="hafta-dugme" data-hafta="6">Hafta 6</button>
+      <button type="button" class="hafta-dugme" data-hafta="7">Hafta 7</button>
+      <button type="button" class="hafta-dugme" data-hafta="8">Hafta 8</button>
+      <button type="button" class="hafta-dugme" data-hafta="9">Hafta 9</button>
+      <button type="button" class="hafta-dugme" data-hafta="10">Hafta 10</button>
+      <button type="button" class="hafta-dugme" data-hafta="11">Hafta 11</button>
+      <button type="button" class="hafta-dugme" data-hafta="12">Hafta 12</button>
+    </div>
+  </nav>
+
+  <main class="ana-icerik">
+    <p id="durum-iletisi" class="durum-iletisi" role="status">Kavramlar yükleniyor...</p>
+    <div id="kart-listesi" class="kart-izgarasi"></div>
+  </main>
+
+  <footer class="sayfa-alt">
+    <p>BMH231 Web Programlama | Berat Barış Baykan - 16008124026 | 2026</p>
+  </footer>
+</body>
+</html>
