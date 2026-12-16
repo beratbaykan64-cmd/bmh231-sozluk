@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Okunabilir alan adlarını sunucuların bağlanmak için kullandığı IP adreslerine çeviren dağıık bir isim sistemidir. Tarayıcıya adres yazdığımızda doğru sunucunun bulunmasını sağlar.",
+    "ornek": "Telefon rehberinde kişinin adını arayıp numarasını bulmaya benzer."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun istemci isteğine verdiği yanıtın sonucunu üç basamaklı sayıyla bildiren koddur. İsteğin başarılı olduğunu, yönlendirildiğini veya hata oluştuğunu gösterir.",
+    "ornek": "Sayfa bulunamadığında alınan 404 yanıtı veya başarılı istekte dönen 200 kodu."
+  },
+  {
+    "id": 3,
+    "terim": "İstemci-Sunucu Mimarisi",
+    "ingilizce": "Client-Server Architecture",
+    "hafta": 3,
+    "tanim": "İstek gönderen tarayıcı veya uygulama ile bu istekleri işleyip yanıt dönen sunucunun görev paylaşımına dayanan yapıdır. Ağ üzerinden veri alışverişinin temelini oluşturur.",
+    "ornek": "Restoranda müşterinin sipariş vermesi ve mutfağın yemeği hazırlayıp sunması gibi."
+  },
+  {
+    "id": 4,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir yazılım projesinin tüm dosyalarını ve bu dosyalarda yapılan değişiklik geçmişini tutan çalışma alanıdır. Yerel bilgisayarda veya GitHub gibi uzak sunucularda bulunabilir.",
+    "ornek": "Bu projede açtığımız bmh231-sozluk GitHub deposu."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Dosyalardaki değişikliklerin açıklama mesajıyla birlikte sürüm geçmişine kaydedilmiş anlık görüntüsüdür. Hata yapıldığında önceki sağlam duruma dönmeyi kolaylaştırır.",
+    "ornek": "kavramlar.json dosyasını ekleyip 'kavramlar.json eklendi' mesajıyla kaydetmek."
+  },
+  {
+    "id": 6,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Ana kod akışından ayrılan bağımsız geliştirme hattıdır. Yeni özelliklerin ana projeyi bozmadan denenmesini sağlar.",
+    "ornek": "Ana sürümdeki main dalı üzerinde çalışırken ayrı bir deneme dalı açmak."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfa bölümlerini yalnızca görünüme göre değil, taşıdıkları anlama göre etiketleme yaklaşımıdır. Hem erişilebilirliği hem de kodun okunabilirliğini artırır.",
+    "ornek": "Ana içerik için main, alt bilgi için footer ve her kart için article etiketi kullanmak."
+  },
+  {
+    "id": 8,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek bir eksende hizalamak, aralık vermek ve sığmadığında alt satıra geçirmek için kullanılan CSS düzen modelidir. Araç çubukları ve menüler için çok uygundur.",
+    "ornek": "Arama kutusu ve hafta düğmelerini yan yana dizip dar ekranda flex-wrap ile alt satıra almak."
+  },
+  {
+    "id": 9,
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Satır ve sütunlardan oluşan iki boyutlu yerleşim sistemidir. Ekran genişliğine göre kart düzenlerini otomatik ayarlamayı kolaylaştırır.",
+    "ornek": "Kartları repeat(auto-fit, minmax(250px, 1fr)) ile geniş ekranda çok, mobilde tek sütun dizmek."
+  },
+  {
+    "id": 10,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesini ağaç yapısında düğümler hâlinde temsil ettiği programlama arayüzüdür. JavaScript ile sayfa içeriğini eklemeye, değiştirmeye veya silmeye olanak tanır.",
+    "ornek": "JavaScript ile yeni bir article düğümü oluşturup sayfadaki kapsayıcıya eklemek."
+  },
+  {
+    "id": 11,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama, yazma veya tuş basma gibi etkileşimlerini yakalayıp belirlenen fonksiyonu çalıştıran yapıdır. Arayüzü etkileşimli hâle getirir.",
+    "ornek": "Arama kutusuna her harf girildiğinde input olayıyla listeyi filtrelemek."
+  },
+  {
+    "id": 12,
+    "terim": "textContent",
+    "ingilizce": "textContent",
+    "hafta": 6,
+    "tanim": "Bir DOM düğümünün metin içeriğini düz metin olarak okumaya ve atamaya yarayan özelliktir. Girdiyi HTML kodu gibi yorumlamadığı için güvenli metin yazımı sağlar.",
+    "ornek": "Kart başlığını ve tanımını kart alanına textContent ile yerleştirmek."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Anahtar-değer çiftleri ve dizilerle yapılandırılmış, insan ve makine tarafından kolay okunan veri biçimidir. Uygulamalar arasında veri taşımak için yaygın kullanılır.",
+    "ornek": "Tüm kavram kayıtlarını nesne dizisi olarak tutan kavramlar.json dosyası."
+  },
+  {
+    "id": 14,
+    "terim": "fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcıdan ağ üzerinden veya yerel sunucudan kaynak istemek ve yanıt almak için kullanılan modern JavaScript arayüzüdür. Promise tabanlı çalışır.",
+    "ornek": "Sayfa açılınca kavramlar.json dosyasını fetch('kavramlar.json') ile çekmek."
+  },
+  {
+    "id": 15,
+    "terim": "async / await",
+    "ingilizce": "Async / Await",
+    "hafta": 7,
+    "tanim": "Asenkron işlemleri daha okunaklı ve sıralı bir akış gibi yazmayı sağlayan JavaScript sözdizimidir. try/catch bloklarıyla birleştiğinde hata yönetimini sadeleştirir.",
+    "ornek": "Yanıt gelene kadar await ile bekleyip hata oluşursa catch bloğunda kullanıcıya mesaj göstermek."
+  },
+  {
+    "id": 16,
+    "terim": "HTTP İsteği",
+    "ingilizce": "HTTP Request",
+    "hafta": 7,
+    "tanim": "İstemcinin sunucudan veri almak veya veri göndermek için oluşturduğu mesajdır. Yöntem (örneğin GET), hedef adres ve başlık bilgilerini içerir.",
+    "ornek": "Tarayıcının kavramlar.json için gönderdiği GET isteği."
+  },
+  {
+    "id": 17,
+    "terim": "HTTP Başlığı",
+    "ingilizce": "HTTP Header",
+    "hafta": 7,
+    "tanim": "İstek veya yanıt mesajının gövdesinden önce taşınan meta bilgi alanıdır. İçerik türü, önbellek kuralları ve durum gibi detayları bildirir.",
+    "ornek": "Yanıtın JSON biçiminde geldiğini belirten Content-Type başlığı."
+  },
+  {
+    "id": 18,
+    "terim": "Durum Yönetimi",
+    "ingilizce": "State Management",
+    "hafta": 9,
+    "tanim": "Uygulamanın o anki verilerini ve kullanıcı seçimlerini tek merkezde veya belirgin değişkenlerde tutma yaklaşımıdır. Arayüzün güncel duruma göre çizilmesini sağlar.",
+    "ornek": "Seçili hafta bilgisini ve arama metnini saklayıp filtrelemeyi buna göre çalıştırmak."
+  },
+  {
+    "id": 19,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzün kendi görünümünü ve davranışını barındıran, yeniden kullanılabilir parçasıdır. Büyük arayüzlerin yönetilebilir parçalara bölünmesini sağlar.",
+    "ornek": "Her kavramı temsil eden kart yapısının bağımsız bir birim olarak kurgulanması."
+  },
+  {
+    "id": 20,
+    "terim": "Arayüz = f(durum)",
+    "ingilizce": "UI as a Function of State",
+    "hafta": 9,
+    "tanim": "Ekranda görünen arayüzün, uygulamanın mevcut durum verisinin doğrudan bir çıktısı olduğunu ifade eden modeldir. Durum değiştiğinde arayüzün de o duruma göre güncellenmesi beklenir.",
+    "ornek": "Arama veya hafta seçimi değiştiğinde kart listesinin yeni duruma göre yeniden çizilmesi."
+  },
+  {
+    "id": 21,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa iskeletinin sunucudan gelip içeriğin tarayıcıda JavaScript çalıştırılarak üretildiği render yaklaşımıdır. Etkileşimli web uygulamalarında sıkça kullanılır.",
+    "ornek": "Sayfa kaynağında boş kapsayıcı gelip kartların tarayıcıda JSON verisinden oluşturulması."
+  },
+  {
+    "id": 22,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Her istek geldiğinde sayfa HTML içeriğinin sunucuda oluşturulup tarayıcıya hazır gönderildiği render stratejisidir. Güncel veri ve ilk yüklemede dolu HTML avantajı sunar.",
+    "ornek": "Kullanıcı sayfayı açtığında güncel verilerle dolu HTML belgesinin sunucuda üretilmesi."
+  },
+  {
+    "id": 23,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların uygulama derleme aşamasında önceden statik HTML dosyaları olarak üretilmesi yöntemidir. Hızlı teslim ve düşük sunucu yükü sağlar.",
+    "ornek": "İçeriği sık değişmeyen dokümantasyon veya sözlük sayfalarının önceden üretilmesi."
+  },
+  {
+    "id": 24,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "Bir frontend kütüphanesinin üzerine yönlendirme, veri çekme ve farklı render stratejileri gibi hazır altyapılar ekleyen çatıdır. Next.js ve Astro bu gruba örnektir.",
+    "ornek": "Sayfa bazında SSR, SSG veya hibrit render seçimi sunan bir yapı kullanmak."
+  },
+  {
+    "id": 25,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "HTTP protokolü ve standart yöntemleri (GET, POST, PUT, DELETE) kullanarak kaynaklar üzerinde işlem yapmaya dayanan servis mimarisidir. İstemci ile sunucu arasında JSON gibi formatlarla haberleşir.",
+    "ornek": "Bir web uygulamasının kullanıcı veya kayıt listesini JSON yanıtı olarak API üzerinden alması."
+  },
+  {
+    "id": 26,
+    "terim": "Ara Katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İstek sunucuya ulaştığında asıl işleyiciye varmadan önce çalışan ve loglama, doğrulama veya yetkilendirme gibi ara işlemleri yapan yazılımdır. Tekrarlayan denetimleri merkezileştirir.",
+    "ornek": "Gelen her isteğin süresini kaydeden veya oturum kontrolü yapan ara katman fonksiyonu."
+  },
+  {
+    "id": 27,
+    "terim": "Veritabanı İndeksi",
+    "ingilizce": "Database Index",
+    "hafta": 11,
+    "tanim": "Tablodaki kayıtları daha hızlı bulmak için belirli sütunlara göre tutulan yardımcı arama yapısıdır. Okuma sorgularını hızlandırır ancak yazma işlemlerinde ek maliyet getirir.",
+    "ornek": "Kitaplıkta konuya göre alfabetik dizin kullanarak tüm rafları tek tek gezmeden sayfa bulmak."
+  },
+  {
+    "id": 28,
+    "terim": "Kimlik Doğrulama",
+    "ingilizce": "Authentication",
+    "hafta": 11,
+    "tanim": "Kullanıcının sistemde iddia ettiği kişi olup olmadığını doğrulama sürecidir. Kullanıcı adı-parola veya belirteç  kontrolüyle gerçekleştirilir.",
+    "ornek": "Sisteme giriş yaparken kullanıcı adı ve şifrenin doğrulanması."
+  },
+  {
+    "id": 29,
+    "terim": "Statik Barındırma",
+    "ingilizce": "Static Hosting",
+    "hafta": 12,
+    "tanim": "HTML, CSS, JavaScript ve JSON gibi sunucu tarafında kod çalıştırmayan dosyaların doğrudan web üzerinden yayınlanmasıdır. GitHub Pages bu hizmeti sunar.",
+    "ornek": "Düz HTML, CSS, JS ve JSON dosyalarını GitHub Pages üzerinden yayınlamak."
+  },
+  {
+    "id": 30,
+    "terim": "Erişilebilirlik",
+    "ingilizce": "Accessibility",
+    "hafta": 12,
+    "tanim": "Web sitelerinin ekran okuyucu kullananlar veya klavye ile gezinenler dâhil tüm kullanıcılar tarafından kullanılabilir olmasını sağlayan yaklaşımdır. Etiketli form elemanları ve kontrast bu kapsamdadır.",
+    "ornek": "Arama kutusuna label bağlamak ve metin ile arka plan arasında yeterli kontrast sağlamak."
+  }
+]
