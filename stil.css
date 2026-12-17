@@ -172,6 +172,16 @@ body {
   flex-direction: column;
   gap: 0.55rem;
   min-width: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kart:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
+}
+
+body.koyu-tema .kart:hover {
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
 }
 
 .kart h2 {
